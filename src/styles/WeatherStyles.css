@@ -1,0 +1,131 @@
+* {
+  font-family: Verdena;
+  color: white;
+  font-size: medium;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 50%;
+}
+body {
+  background-image: url("../assets/background.png");
+}
+.weather {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 60px;
+  font-weight: bold;
+}
+
+.WeatherCard {
+  background: linear-gradient(145deg, #6cb2e2, #4a8bb8);
+  border-radius: 20px;
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.25),
+    -4px -4px 10px rgba(255, 255, 255, 0.4);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+.WeatherCard:hover {
+  box-shadow: 12px 12px 25px rgba(0, 0, 0, 0.3),
+    -6px -6px 15px rgba(255, 255, 255, 0.5);
+}
+.location {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.location h3 {
+  margin: 0;
+}
+.weatherImageContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.image {
+  scale: 1;
+  padding: 0px;
+  object-fit: cover;
+}
+
+.cityInput {
+  background-color: #6ca9e29d;
+  border: 2px solid bisque;
+  color: #fff;
+  padding: 8px 12px;
+  outline: none;
+  font-size: 18px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+  margin-bottom: 40px;
+  margin-right: 20px;
+}
+
+.cityInput:focus {
+  border-color: rgb(251, 215, 170);
+  box-shadow: 0 0 6px rgba(250, 195, 128, 0.599);
+}
+
+.cityInput::placeholder {
+  color: #ffffffdf;
+}
+
+.buttonWeather {
+  background-color: #efb592;
+  border: 2px solid bisque;
+  font-size: 18px;
+  padding: 8px;
+  border-radius: 6px;
+}
+.buttonWeather:hover {
+  background-color: #e79f73;
+  border: 2px solid bisque;
+}
+.temp {
+  font-size: 22px;
+  padding-top: 15px;
+}
+.city {
+  font-size: 26px;
+}
+.country {
+  color: rgb(255, 186, 101);
+}
+.description {
+  margin-top: 0px;
+  font-size: 18px;
+}
+.buttonDetails {
+  background-color: transparent;
+  font-size: 20px;
+  padding: 0px;
+  margin: 0px;
+  border-color: white;
+  border-radius: 5px;
+}
+.buttonDetails:hover {
+  background-color: #49a3e0;
+  border: 2px solid white;
+}
+.logo {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  scale: 30%;
+  border: 5px solid white;
+  border-radius: 50%;
+}
+.weather-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative; 
+  padding-top: 100px;
+}

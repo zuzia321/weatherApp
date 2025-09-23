@@ -1,12 +1,9 @@
 interface IButtonProps {
   label: string;
   onClick: () => void;
-  type: "add" | "del" | "icon" | "find" | "det";
+  type: "find" | "det";
 }
 const ClassNameMap = {
-  add: "buttonAdd",
-  del: "buttonClean",
-  icon: "icon",
   find: "buttonWeather",
   det: "buttonDetails",
 };

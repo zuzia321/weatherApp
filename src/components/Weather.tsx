@@ -67,7 +67,7 @@ const Weather = () => {
   const name = coordinates[0]?.local_names?.pl || coordinates[0]?.name || "";
 
   return (
-    <div className="weather-wrapper">
+    <>
       <img src={logo} className="logo" />
       <h1 className="weather"> Pogoda</h1>
       <input
@@ -117,7 +117,7 @@ const Weather = () => {
           </div>
         )
       )}
-    </div>
+    </>
   );
 };
 export default Weather;
